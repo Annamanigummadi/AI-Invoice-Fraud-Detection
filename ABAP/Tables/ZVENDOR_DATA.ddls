@@ -1,0 +1,14 @@
+@EndUserText.label : 'Vendor Master Data'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zvendor_data {
+
+  key client    : abap.clnt not null;
+  key vendor_id : abap.int4 not null;
+  vendor_name   : abap.char(50);
+  city          : abap.char(30);
+  country       : abap.char(30);
+
+}
