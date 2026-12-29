@@ -1,0 +1,9 @@
+managed implementation in class zbp_i_invoice_analysis unique;
+strict ( 2 );
+define behavior for ZI_INVOICE_ANALYSIS
+persistent table zinvoice_data
+lock master
+authorization master ( none )
+{
+  field ( readonly ) InvoiceID, VendorID, Amount, RiskLevel;
+}
