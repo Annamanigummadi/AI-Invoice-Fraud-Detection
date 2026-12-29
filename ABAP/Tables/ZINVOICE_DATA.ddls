@@ -1,0 +1,14 @@
+@EndUserText.label : 'Invoice Fraud Detection Data'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zinvoice_data {
+
+  key client     : abap.clnt not null;
+  key invoice_id : abap.int4 not null;
+  vendor_id      : abap.int4;
+  amount         : abap.dec(15,2);
+  risk_level     : abap.char(10);
+
+}
