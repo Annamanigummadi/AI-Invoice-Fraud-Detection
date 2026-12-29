@@ -1,0 +1,5 @@
+@EndUserText.label: 'Invoice Management Service'
+define service ZUI_INVOICE_SERVICE {
+    expose ZI_INVOICE_ANALYSIS;
+    expose ZI_VENDOR_DETAILS;
+}
