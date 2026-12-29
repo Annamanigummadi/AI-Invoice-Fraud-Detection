@@ -1,0 +1,12 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Vendor Details'
+@Metadata.ignorePropagatedAnnotations: true
+
+define root view entity ZI_VENDOR_DETAILS
+  as select from zvendor_data
+{
+    key vendor_id   as VendorID,
+        vendor_name as VendorName,
+        city        as City,
+        country     as Country
+}
