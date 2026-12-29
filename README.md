@@ -33,16 +33,29 @@ The current implementation uses rule-based risk classification.
 | Amount below 50000 | LOW |
 
 ## SAP Objects Developed
+
+**Database Tables**
 - ZINVOICE_DATA
 - ZVENDOR_DATA
+
+**ABAP Classes**
 - ZCL_INVOICE_FRAUD
 - ZCL_INVOICE_INSERT
 - ZCL_INVOICE_ANALYZER
 - ZCL_INVOICE_REPORT
 - ZCL_DUPLICATE_CHECK
+- ZCL_VENDOR_INSERT
 - ZCL_VENDOR_RISK
+
+**CDS View Entities**
 - ZI_INVOICE_ANALYSIS
 - ZI_VENDOR_DETAILS
+
+**Behavior**
+- ZI_INVOICE_ANALYSIS (Behavior Definition)
+- ZBP_I_INVOICE_ANALYSIS (Behavior Pool Class)
+
+**Services**
 - ZUI_INVOICE_SERVICE
 - ZUI_INVOICE_BINDING
 
