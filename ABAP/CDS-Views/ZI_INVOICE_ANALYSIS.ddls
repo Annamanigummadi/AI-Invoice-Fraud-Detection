@@ -1,0 +1,16 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Invoice Risk Analysis'
+@Metadata.ignorePropagatedAnnotations: true
+
+define root view entity ZI_INVOICE_ANALYSIS
+  as select from zinvoice_data
+  association [0..1] to ZI_VENDOR_DETAILS as _Vendor
+    on $projection.VendorID = _Vendor.VendorID
+{
+    key invoice_id as InvoiceID,
+        vendor_id  as VendorID,
+        amount     as Amount,
+        risk_level as RiskLevel,
+        _Vendor.VendorName as VendorName,
+        _Vendor
+}
